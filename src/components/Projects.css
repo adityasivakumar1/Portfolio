@@ -1,0 +1,120 @@
+.projects{
+    padding:100px 0;
+    background:#111827;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+    gap:30px;
+    margin-top:50px;
+}
+
+.project-card{
+    position:relative;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border-radius:22px;
+    padding:30px;
+    transition:.35s;
+    overflow:hidden;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    border-color:#38bdf8;
+    box-shadow:0 20px 40px rgba(56,189,248,.2);
+}
+
+.featured{
+    border:1px solid #38bdf8;
+}
+
+.badge{
+    position:absolute;
+    top:20px;
+    right:20px;
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:#fff;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.project-image{
+    width:100%;
+    height:180px;
+    background:linear-gradient(135deg,#1e293b,#334155);
+    border-radius:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:60px;
+    margin-bottom:25px;
+}
+
+.project-card h3{
+    font-size:24px;
+    color:#fff;
+    margin-bottom:15px;
+}
+
+.project-card p{
+    color:#cbd5e1;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.tech-stack{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.tech-stack span{
+    background:#1e293b;
+    color:#fff;
+    padding:8px 14px;
+    border-radius:20px;
+    font-size:13px;
+}
+
+.project-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.project-buttons button{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:#fff;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.project-buttons button:hover{
+    transform:translateY(-3px);
+}
+
+@media(max-width:768px){
+
+.projects-grid{
+    grid-template-columns:1fr;
+}
+
+.project-card{
+    padding:25px;
+}
+
+.project-image{
+    height:160px;
+}
+
+}
